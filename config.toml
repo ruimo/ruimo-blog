@@ -12,6 +12,10 @@ build_search_index = false
 
 theme = "kita"
 
+ignored_content = [
+    "**/AGENTS.md",
+]
+
 generate_feeds = true
 
 # RSS feed configuration
