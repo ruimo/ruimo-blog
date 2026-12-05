@@ -1,0 +1,1 @@
+GitHubのcloneしたものは、ローカルでは~/rust/donebellにある。

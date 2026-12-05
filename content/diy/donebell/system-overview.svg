@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 356" width="420" height="356" role="img" aria-labelledby="title desc">
+  <title id="title">電子レンジの完了音を検出して通知する構成</title>
+  <desc id="desc">電子レンジの音をマイクで拾い、アンプと折り返し防止フィルターを通す。CH32V003のADCで8 kHzで取り込み、Goertzel法と鳴動パターンで音を判別して通知する。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0l8 4-8 4z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="418" height="354" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="18" y="178" width="384" height="117" rx="10" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <g fill="#fff" stroke="#94a3b8">
+    <rect x="101" y="49" width="218" height="30" rx="6"/>
+    <rect x="101" y="96" width="218" height="30" rx="6"/>
+    <rect x="101" y="143" width="218" height="30" rx="6"/>
+    <rect x="101" y="191" width="218" height="30" rx="6"/>
+    <rect x="101" y="238" width="218" height="44" rx="6"/>
+    <rect x="101" y="312" width="218" height="30" rx="6"/>
+  </g>
+  <g fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)">
+    <path d="M210 32v16"/>
+    <path d="M210 79v16"/>
+    <path d="M210 126v16"/>
+    <path d="M210 173v17"/>
+    <path d="M210 221v16"/>
+    <path d="M210 282v29"/>
+  </g>
+  <g fill="#0f172a" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="210" y="26">電子レンジからの音</text>
+    <text x="210" y="69">マイク</text>
+    <text x="210" y="116">アンプ</text>
+    <text x="210" y="163">折り返し防止フィルター</text>
+    <text x="210" y="211">ADC（8 kHz）</text>
+    <text x="210" y="256">音検出・種類の判別</text>
+    <text x="210" y="274" font-size="12">Goertzel法 ＋ 鳴動パターン</text>
+    <text x="210" y="332">通知</text>
+    <text x="60" y="200" font-size="11" fill="#075985">CH32V003</text>
+  </g>
+</svg>
