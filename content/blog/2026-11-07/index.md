@@ -2,7 +2,7 @@
 date ="2026-11-07"
 title = "近所を散歩"
 [taxonomies]
-tags = ["diy"]
+tags = ["散歩"]
 [extra]
 og_image = "ogp.jpg"
 +++
